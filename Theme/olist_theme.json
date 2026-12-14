@@ -1,0 +1,7 @@
+{
+  "name": "Olist Dark",
+  "dataColors": ["#3CC8C0","#FFB547","#7A6BD6","#D4537E","#4FD08F","#FF6B6B"],
+  "background": "#13233A",
+  "foreground": "#EAF1FA",
+  "tableAccent": "#3CC8C0"
+}
