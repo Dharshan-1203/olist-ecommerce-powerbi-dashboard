@@ -2,7 +2,7 @@
 
 An end-to-end analysis of 100K+ Brazilian e-commerce orders using Excel and Power BI, from data cleaning to an interactive dashboard.
 
-![Dashboard](olist-ecommerce-powerbi-dashboard/Dashboard/Dashboard.png)
+![Dashboard](Dashboard/Dashboard.png)
 
 ## Business questions
 - How has revenue grown over time, and when did it peak?
